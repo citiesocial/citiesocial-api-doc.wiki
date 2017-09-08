@@ -32,11 +32,11 @@
             "published_at": "2017-08-24T12:14:46+08:00",
             "template_suffix": "flash",
             "products_count": 8,
-            "cover_image_src": "https://cdn.shopify.com/abc.png",
+            "cover_image_src": "https://...",
             "metafields": [
                 {
-                    "namespace": "citiesocial",
-                    "key": "brand-country",
+                    "namespace": "abc",
+                    "key": "def",
                     "value": "日本"
                 },
                 ...
@@ -57,7 +57,7 @@
   * **Code:** 401 UNAUTHORIZED <br />
     **Content:** `{ error : "You are unauthorized to make this request." }`
 
-* **Sample Call:**
+* **Sample Successful Response:**
 
 ```json
 {
