@@ -14,7 +14,7 @@
 ### Collection/Collections
 
 * Get list of flash-sale collections<br/>
-/collections/flash-all/
+[/collections/flash-all/](https://github.com/citiesocial/citiesocial-api-doc/wiki/Get-List-of-Collections)
 
 ### Product/Products
 
