@@ -50,7 +50,7 @@
 * **Error Response:**
 
   * **Code:** 404 NOT FOUND <br />
-    **Content:** `{ message : "User doesn't exist" }`
+    **Content:** `{ error : "User doesn't exist" }`
 
   OR
 
@@ -59,13 +59,126 @@
 
 * **Sample Call:**
 
-  ```javascript
-    $.ajax({
-      url: "/users/1",
-      dataType: "json",
-      type : "GET",
-      success : function(r) {
-        console.log(r);
-      }
-    });
+  ```json
+{
+    "collections": [
+        {
+            "id": 410286098,
+            "title": "燒烤大將卡式爐 串燒烤肉一爐兩用 「居酒屋級」炙燒輕鬆做",
+            "handle": "iwatani-9-15",
+            "published_at": "2017-08-24T12:14:46+08:00",
+            "template_suffix": "flash",
+            "products_count": 8,
+            "cover_image_src": "https://cdn.shopify.com/s/files/1/0254/0393/collections/600-3_8e2357f7-efef-4bb3-994e-137cdc9e5903.jpg?v=1504835696",
+            "metafields": [
+                {
+                    "namespace": "citiesocial",
+                    "key": "brand-country",
+                    "value": "日本"
+                },
+                {
+                    "namespace": "citiesocial",
+                    "key": "brand-name",
+                    "value": "IWATANI"
+                },
+                {
+                    "namespace": "citiesocial",
+                    "key": "discount-off",
+                    "value": "37"
+                },
+                {
+                    "namespace": "citiesocial",
+                    "key": "ending-datetime-utc",
+                    "value": "2017-09-15 15:59"
+                },
+                {
+                    "namespace": "citiesocial",
+                    "key": "is-multiple-discount",
+                    "value": "true"
+                },
+                {
+                    "namespace": "citiesocial",
+                    "key": "normalized-title",
+                    "value": "日本 IWATANI 燒烤大將卡式爐 串燒烤肉一爐兩用 「居酒屋級」炙燒輕鬆做 63 折起 | 9/15 結束"
+                }
+            ],
+            "primary_group_id": 15
+        },
+        {
+            "id": 411099474,
+            "title": "無線高傳真實木音響 簡約設計.溫潤質感 超越小音響的聲音水準",
+            "handle": "celia-and-perah-9-15",
+            "published_at": "2017-08-28T18:56:51+08:00",
+            "template_suffix": "flash",
+            "products_count": 5,
+            "cover_image_src": "https://cdn.shopify.com/s/files/1/0254/0393/collections/CELIA_PERAH_600_20170908_73180c04-f982-4212-ba59-30e25042172d.gif?v=1504835268",
+            "metafields": [
+                {
+                    "namespace": "citiesocial",
+                    "key": "brand-name",
+                    "value": "CELIA&PERAH"
+                },
+                {
+                    "namespace": "citiesocial",
+                    "key": "discount-off",
+                    "value": "12"
+                },
+                {
+                    "namespace": "citiesocial",
+                    "key": "ending-datetime-utc",
+                    "value": "2017-09-15 15:59"
+                },
+                {
+                    "namespace": "citiesocial",
+                    "key": "normalized-title",
+                    "value": "CELIA&PERAH 無線高傳真實木音響 簡約設計.溫潤質感 超越小音響的聲音水準 88 折 | 9/15 結束"
+                }
+            ],
+            "primary_group_id": 16
+        },
+        {
+            "id": 411978130,
+            "title": "迷你冰淇淋機 一個按鈕即能輕鬆做出美味可口的個性化冰品",
+            "handle": "recolte-9-15",
+            "published_at": "2017-09-04T18:44:17+08:00",
+            "template_suffix": "flash",
+            "products_count": 4,
+            "cover_image_src": "https://cdn.shopify.com/s/files/1/0254/0393/collections/30_7b57872c-9f38-4b4a-8125-f5da60763658.jpg?v=1504835235",
+            "metafields": [
+                {
+                    "namespace": "citiesocial",
+                    "key": "brand-country",
+                    "value": "日本"
+                },
+                {
+                    "namespace": "citiesocial",
+                    "key": "brand-name",
+                    "value": "recolte"
+                },
+                {
+                    "namespace": "citiesocial",
+                    "key": "discount-off",
+                    "value": "62"
+                },
+                {
+                    "namespace": "citiesocial",
+                    "key": "ending-datetime-utc",
+                    "value": "2017-09-15 15:59"
+                },
+                {
+                    "namespace": "citiesocial",
+                    "key": "is-multiple-discount",
+                    "value": "true"
+                },
+                {
+                    "namespace": "citiesocial",
+                    "key": "normalized-title",
+                    "value": "日本 recolte 迷你冰淇淋機 一個按鈕即能輕鬆做出美味可口的個性化冰品 38 折起 | 9/15 結束"
+                }
+            ],
+            "primary_group_id": 15,
+            "video_url": "https://www.youtube.com/embed/KaUXdvYTI3k?ecver=2"
+        }
+    ]
+}
   ```
