@@ -13,7 +13,8 @@
 
 ### Collection/Collections
 
-* Get list of flash-sale collections
+* Get list of flash-sale collections<br/>
+/collections/flash-all/
 
 ### Product/Products
 
