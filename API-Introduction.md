@@ -18,5 +18,5 @@
 
 ### Product/Products
 
-* Get list of products within a specific collection
+* Get list of products within a specific collection<br/>
 [/collections/{{ colleciton-id }}/products/](https://github.com/citiesocial/citiesocial-api-doc/wiki/Get-List-of-Products-of-a-Collection)
