@@ -27,21 +27,15 @@
     "collections": [
         {
             "id": 123,
-            "title": "日本餐具組",
-            "handle": "iwatani-9-15",
-            "published_at": "2017-08-24T12:14:46+08:00",
-            "template_suffix": "flash",
-            "products_count": 8,
-            "cover_image_src": "https://...",
+            ...
             "metafields": [
                 {
-                    "namespace": "abc",
-                    "key": "def",
-                    "value": "日本"
+                    "namespace": "a",
+                    "key": "b",
+                    "value": "c"
                 },
                 ...
-            ],
-            "primary_group_id": 15
+            ]
         }
         ...
     ]
