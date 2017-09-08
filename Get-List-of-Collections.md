@@ -23,7 +23,8 @@
 * **Success Response:**
 
   * **Code:** 200 <br />
-    **Content:** `{
+    **Content:** ```json
+{
     "collections": [
         {
             "id": 410286098,
@@ -67,9 +68,8 @@
             ],
             "primary_group_id": 15
         }
-        ...
     ]
-}`
+}```
  
 * **Error Response:**
 
