@@ -15,6 +15,7 @@
    **Optional:**
  
    `page=[integer]`
+
    `limit=[integer]`
 
 * **Data Params**
