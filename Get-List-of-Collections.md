@@ -59,7 +59,7 @@
 
 * **Sample Call:**
 
-  ```json
+```json
 {
     "collections": [
         {
@@ -181,4 +181,4 @@
         }
     ]
 }
-  ```
+```
