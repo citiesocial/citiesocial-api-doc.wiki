@@ -1,6 +1,6 @@
-**Get List of Collections**
+**Get Product Details**
 ----
-  Returns list of _****ongoing flash-sale collections****_ in JSON format.
+  Returns data of _****a single product****_ in JSON format.
 
 * **URL**
 
