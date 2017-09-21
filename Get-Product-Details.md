@@ -4,7 +4,7 @@
 
 * **URL**
 
-  /products/{product_id}/
+  /products/{{ product-id }}/
 
 * **Method:**
 
