@@ -10,7 +10,7 @@
 
   `GET`
   
-*  **URL Params**
+* **URL Params**
 
   None
 
