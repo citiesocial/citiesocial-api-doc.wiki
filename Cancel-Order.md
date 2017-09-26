@@ -43,44 +43,46 @@
 * **Sample Successful Response:**
 ```
 {
-    "total_price": 30,
-    "name": "#1208",
-    "items": [
-        {
-            "shipment": null,
-            "estimated_shipping_date": null,
-            "name": "Active 水煙筒 - 原木",
-            "is_refunded": false,
-            "variant_id": 1793693507
+    "order": {
+        "total_price": 30,
+        "name": "#1208",
+        "items": [
+            {
+                "shipment": null,
+                "estimated_shipping_date": null,
+                "name": "Active 水煙筒 - 原木",
+                "is_refunded": false,
+                "variant_id": 1793693507
+            },
+            {
+                "shipment": null,
+                "estimated_shipping_date": null,
+                "name": "Active 水煙筒 - 原木",
+                "is_refunded": false,
+                "variant_id": 1793693507
+            },
+            {
+                "shipment": null,
+                "estimated_shipping_date": null,
+                "name": "Active 水煙筒 - 橘 - 橘灰",
+                "is_refunded": false,
+                "variant_id": 1793680195
+            }
+        ],
+        "financial_status": "pending",
+        "id": "5764461518",
+        "shipping_address": {
+            "city": "台北市",
+            "first_name": "小明",
+            "last_name": "王",
+            "zip": "100",
+            "title": "先生",
+            "address1": "中正區",
+            "address2": "八德路一段",
+            "phone": "0912345678"
         },
-        {
-            "shipment": null,
-            "estimated_shipping_date": null,
-            "name": "Active 水煙筒 - 原木",
-            "is_refunded": false,
-            "variant_id": 1793693507
-        },
-        {
-            "shipment": null,
-            "estimated_shipping_date": null,
-            "name": "Active 水煙筒 - 橘 - 橘灰",
-            "is_refunded": false,
-            "variant_id": 1793680195
-        }
-    ],
-    "financial_status": "pending",
-    "id": "5764461518",
-    "shipping_address": {
-        "city": "台北市",
-        "first_name": "小明",
-        "last_name": "王",
-        "zip": "100",
-        "title": "先生",
-        "address1": "中正區",
-        "address2": "八德路一段",
-        "phone": "0912345678"
-    },
-    "is_cancelled": true,
-    "email": "service@citiesocial.com"
+        "is_cancelled": true,
+        "email": "service@citiesocial.com"
+    }
 }
 ```
