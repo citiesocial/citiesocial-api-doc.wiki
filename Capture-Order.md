@@ -15,7 +15,7 @@
 * **Data Params**
 ```
 {
-    "checkout_id": "1234567890123"(string, 授權代碼)
+    "reference_key": "1234567890123"(string, 授權代碼)
 }
 ```
 
