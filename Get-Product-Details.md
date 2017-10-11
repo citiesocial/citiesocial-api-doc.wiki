@@ -56,8 +56,9 @@
   * **Code:** 401 UNAUTHORIZED <br />
     **Content:** `Unauthorized access`
 
-* **Sample Successful Response:**
+* **Sample Successful Response:**  
 
+單一規格商品
 ```json
 {
     "product": {
@@ -79,6 +80,89 @@
                 "option2": null,
                 "option3": null,
                 "option1": "Default Title"
+            }
+        ]
+    }
+}
+```
+多規格商品
+```json
+{
+    "product": {
+        "id": 10699168914,
+        "title": "色票保溫隨行杯",
+        "handle": "product-9159",
+        "tags": "__cp_5865, __cs_is_available_oversea, __mc_393, __proposed_21523, hk, PD_cpd_12787",
+        "brand": "PantoneUniverse",
+        "published_at": "2017-10-02T09:45:57+08:00",
+        "compare_at_price": 1290,
+        "price": 1032,
+        "cover_image_url": "https://cdn.shopify.com/s/files/1/0254/0393/products/Pantone_41.jpg?v=1506307469",
+        "total_inventory_quantity": 427,
+        "variants": [
+            {
+                "title": "黃",
+                "inventory_quantity": 40,
+                "id": 44831571218,
+                "option2": null,
+                "option3": null,
+                "option1": "黃"
+            },
+            {
+                "title": "紅",
+                "inventory_quantity": 78,
+                "id": 44831571346,
+                "option2": null,
+                "option3": null,
+                "option1": "紅"
+            },
+            {
+                "title": "粉",
+                "inventory_quantity": 40,
+                "id": 44831571474,
+                "option2": null,
+                "option3": null,
+                "option1": "粉"
+            },
+            {
+                "title": "紫",
+                "inventory_quantity": 39,
+                "id": 44831571538,
+                "option2": null,
+                "option3": null,
+                "option1": "紫"
+            },
+            {
+                "title": "藍",
+                "inventory_quantity": 76,
+                "id": 44831571666,
+                "option2": null,
+                "option3": null,
+                "option1": "藍"
+            },
+            {
+                "title": "綠",
+                "inventory_quantity": 38,
+                "id": 44831571794,
+                "option2": null,
+                "option3": null,
+                "option1": "綠"
+            },
+            {
+                "title": "灰",
+                "inventory_quantity": 76,
+                "id": 44831571922,
+                "option2": null,
+                "option3": null,
+                "option1": "灰"
+            },
+            {
+                "title": "黑",
+                "inventory_quantity": 40,
+                "id": 44831571986,
+                "option2": null,
+                "option3": null,
+                "option1": "黑"
             }
         ]
     }
