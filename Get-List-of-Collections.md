@@ -64,10 +64,10 @@ response parameters:
 "cover_image_src": 閃購 cover image  
 "metafields": 紀錄閃購 data 用，只要看裡面的key跟value即可  
 (
- "key": "brand-country" --> 品牌國家
- "key": "brand-name"  --> 品牌名稱
- "key": "discount-off" --> discount off maximum percentage (ex: 40 --> 最高六折)
- "key": "ending-datetime-utc" --> 結束時間(timezone: UTC)
+ "key": "brand-country" --> 品牌國家  
+ "key": "brand-name"  --> 品牌名稱  
+ "key": "discount-off" --> discount off maximum percentage (ex: 40 --> 最高六折)  
+ "key": "ending-datetime-utc" --> 結束時間(timezone: UTC)  
  
 )
 
