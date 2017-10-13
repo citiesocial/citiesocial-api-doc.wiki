@@ -47,6 +47,17 @@
 
 * **Sample Successful Response:**
 
+response parameters:  
+
+"id": 商品 id 
+"title": 商品 名稱  
+"handle": 僅citiesocial內部使用  
+"brand": 品牌名稱  
+"published_at": 商品上架時間  
+"compare_at_price": 商品原售價   
+"price": 商品新售價  
+"cover_image_url": 商品 cover image  
+
 ```json
 {
     "products": [
