@@ -63,7 +63,7 @@ response parameters:
 "products_count": 該檔閃購 商品總數  
 "cover_image_src": 閃購 cover image  
 "primary_group_id": 僅citiesocial內部使用  
-"metafields": 紀錄閃購 data 用，只要看裡面的key跟value即可
+"metafields": 紀錄閃購 data 用，只要看裡面的key跟value即可  
 (  
  "key": "brand-country" --> 品牌國家  
  "key": "brand-name"  --> 品牌名稱  
