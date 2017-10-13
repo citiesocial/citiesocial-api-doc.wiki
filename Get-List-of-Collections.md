@@ -62,14 +62,16 @@ response parameters:
 "template_suffix": 僅citiesocial內部使用  
 "products_count": 該檔閃購 商品總數  
 "cover_image_src": 閃購 cover image  
-"metafields": 紀錄閃購 data 用，只要看裡面的key跟value即可  
-(
+"primary_group_id": 僅citiesocial內部使用  
+"metafields": 紀錄閃購 data 用，只要看裡面的key跟value即可
+(  
  "key": "brand-country" --> 品牌國家  
  "key": "brand-name"  --> 品牌名稱  
  "key": "discount-off" --> discount off maximum percentage (ex: 40 --> 最高六折)  
  "key": "ending-datetime-utc" --> 結束時間(timezone: UTC)  
- 
-)
+ "key": "is-multiple-discount" --> 僅citiesocial內部使用  
+ "key": "normalized-title" --> 閃購名稱（加上metafields的資訊後的完整版)
+)  
 
 
 
