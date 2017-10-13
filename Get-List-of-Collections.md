@@ -70,7 +70,7 @@ response parameters:
  "key": "discount-off" --> discount off maximum percentage (ex: 40 --> 最高六折)  
  "key": "ending-datetime-utc" --> 結束時間(timezone: UTC)  
  "key": "is-multiple-discount" --> 僅citiesocial內部使用  
- "key": "normalized-title" --> 閃購名稱（加上metafields的資訊後的完整版)
+ "key": "normalized-title" --> 閃購名稱（加上metafields的資訊後的完整版)  
 )  
 
 
