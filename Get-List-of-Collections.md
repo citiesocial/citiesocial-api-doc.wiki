@@ -63,137 +63,70 @@ response parameters:
 "products_count": 該檔閃購 商品總數  
 "cover_image_src": 閃購 cover image  
 "primary_group_id": 僅citiesocial內部使用  
-"metafields": 紀錄閃購 data 用，只要看裡面的key跟value即可  
-(  
- "key": "brand-country" --> 品牌國家  
- "key": "brand-name"  --> 品牌名稱  
- "key": "discount-off" --> discount off maximum percentage (ex: 40 --> 最高六折)  
- "key": "ending-datetime-utc" --> 結束時間(timezone: UTC)  
- "key": "is-multiple-discount" --> 僅citiesocial內部使用  
- "key": "normalized-title" --> 閃購名稱（加上metafields的資訊後的完整版)  
-)  
-
+"slide_images": 閃購輪播圖 長方形 cover images
+"description_html": 閃購文案html
 
 
 ```json
 {
     "collections": [
         {
-            "id": 410286098,
-            "title": "燒烤大將卡式爐 串燒烤肉一爐兩用 「居酒屋級」炙燒輕鬆做",
-            "handle": "iwatani-9-15",
-            "published_at": "2017-08-24T12:14:46+08:00",
+            "id": 413556946,
+            "title": "車用抬頭顯示器 降低車禍機會 開車導航無須低頭",
+            "handle": "hudway-10-17",
+            "published_at": "2017-09-28T17:54:33+08:00",
             "template_suffix": "flash",
-            "products_count": 8,
-            "cover_image_src": "https://cdn.shopify.com/s/files/1/0254/0393/collections/600-3_8e2357f7-efef-4bb3-994e-137cdc9e5903.jpg?v=1504835696",
-            "metafields": [
-                {
-                    "namespace": "citiesocial",
-                    "key": "brand-country",
-                    "value": "日本"
-                },
-                {
-                    "namespace": "citiesocial",
-                    "key": "brand-name",
-                    "value": "IWATANI"
-                },
-                {
-                    "namespace": "citiesocial",
-                    "key": "discount-off",
-                    "value": "37"
-                },
-                {
-                    "namespace": "citiesocial",
-                    "key": "ending-datetime-utc",
-                    "value": "2017-09-15 15:59"
-                },
-                {
-                    "namespace": "citiesocial",
-                    "key": "is-multiple-discount",
-                    "value": "true"
-                },
-                {
-                    "namespace": "citiesocial",
-                    "key": "normalized-title",
-                    "value": "日本 IWATANI 燒烤大將卡式爐 串燒烤肉一爐兩用 「居酒屋級」炙燒輕鬆做 63 折起 | 9/15 結束"
-                }
+            "cover_image_src": "https://cdn.shopify.com/s/files/1/0254/0393/collections/collection_fc49b0d6-f796-4e80-8b88-9f510f145ae8.jpg?v=1507599914",
+            "primary_group_id": 18,
+            "video_url": "https://youtu.be/c8C6k1c6xAA",
+            "slide_images": [
+                "https://cdn.shopify.com/s/files/1/0872/8600/products/1_4eba401b-e05e-409e-a295-6dfa34e6e5df.jpg?v=1506592478",
+                "https://cdn.shopify.com/s/files/1/0872/8600/products/4_ae3a964f-cb0c-4db6-8cd6-05328e8638de.jpg?v=1506592481",
+                "https://cdn.shopify.com/s/files/1/0872/8600/products/ROAD_green-2.jpg?v=1506592485",
+                "https://cdn.shopify.com/s/files/1/0872/8600/products/2_bc50941e-20ae-4e35-ba92-56051c4f3d37.jpg?v=1506592487",
+                "https://cdn.shopify.com/s/files/1/0872/8600/products/5_489d42fa-7892-4303-b53a-0df521913167.jpg?v=1506592490",
+                "https://cdn.shopify.com/s/files/1/0872/8600/products/in_china.jpg?v=1506592493",
+                "https://cdn.shopify.com/s/files/1/0872/8600/products/6_13881a00-e18e-49de-8254-87767be2fda4.jpg?v=1506592495"
             ],
-            "primary_group_id": 15
+            "description_html": "<div>\n <br/>\n 每年有約120,000人因為開車時分心而喪失性命，HUDWAY相信，一定有簡單的方法可以改善這個狀況！為了提升車輛駕駛的安全性，HUDWAY研發了全新的HUDWAY Glass，讓駕駛們無須分心看導航裝置或低頭看手機，完全不用從路面移開視線，就能夠跟隨導航的指引。\n</div>"
         },
         {
-            "id": 411099474,
-            "title": "無線高傳真實木音響 簡約設計.溫潤質感 超越小音響的聲音水準",
-            "handle": "celia-and-perah-9-15",
-            "published_at": "2017-08-28T18:56:51+08:00",
+            "id": 413624466,
+            "title": "超聲波清洗機「1分鐘」徹底清潔灰塵/污垢 專業清洗簡單擁有",
+            "handle": "smartclean-10-19",
+            "published_at": "2017-09-29T17:52:35+08:00",
             "template_suffix": "flash",
-            "products_count": 5,
-            "cover_image_src": "https://cdn.shopify.com/s/files/1/0254/0393/collections/CELIA_PERAH_600_20170908_73180c04-f982-4212-ba59-30e25042172d.gif?v=1504835268",
-            "metafields": [
-                {
-                    "namespace": "citiesocial",
-                    "key": "brand-name",
-                    "value": "CELIA&PERAH"
-                },
-                {
-                    "namespace": "citiesocial",
-                    "key": "discount-off",
-                    "value": "12"
-                },
-                {
-                    "namespace": "citiesocial",
-                    "key": "ending-datetime-utc",
-                    "value": "2017-09-15 15:59"
-                },
-                {
-                    "namespace": "citiesocial",
-                    "key": "normalized-title",
-                    "value": "CELIA&PERAH 無線高傳真實木音響 簡約設計.溫潤質感 超越小音響的聲音水準 88 折 | 9/15 結束"
-                }
+            "cover_image_src": "https://cdn.shopify.com/s/files/1/0254/0393/collections/800_9fbfb5bb-3f12-491e-9888-d796cad55aef.jpg?v=1507772732",
+            "primary_group_id": 18,
+            "video_url": "https://youtu.be/NnXYYDUDzHk",
+            "slide_images": [
+                "https://cdn.shopify.com/s/files/1/0872/8600/products/E8_BC_AA_E6_92_AD_E5_9C_963_1220x715_ea8a81fb-6dc3-4006-9927-294540f58b5e.jpg?v=1506678761",
+                "https://cdn.shopify.com/s/files/1/0872/8600/products/E8_BC_AA_E6_92_AD_E5_9C_962_1220x715_3a807aa2-79e1-465f-a00d-bfa7c8757397.jpg?v=1506678767",
+                "https://cdn.shopify.com/s/files/1/0872/8600/products/E8_BC_AA_E6_92_AD_E5_9C_961_1220x715_00d0b261-d01f-4520-aa27-307f7185a8b5.jpg?v=1506678764",
+                "https://cdn.shopify.com/s/files/1/0872/8600/products/1220x715_bac3736c-b928-423f-9e9d-1c8f15adcefd.jpg?v=1506678770",
+                "https://cdn.shopify.com/s/files/1/0872/8600/products/1220x715_TQMSM7p.jpg?v=1506678773"
             ],
-            "primary_group_id": 16
+            "description_html": "<div>\n <br/>\n 我們專注於設計和製造價格合理的產品，同時一直在推廣獨特的設計，優質的專利產品。我們樂於與您分享創新的超聲波技術，讓您時刻擁有潔淨，安全，優質和時尚的享受。專注生產眼鏡，珠寶等超聲波清洗機，致力為每一個家庭提供全方位，專業，優質，安全，高科技的超聲波清洗機。透過創新的超聲波技術，定必令您的視野更加清晰並且使您的珠寶保持如新的閃耀。\n</div>"
         },
         {
-            "id": 411978130,
-            "title": "迷你冰淇淋機 一個按鈕即能輕鬆做出美味可口的個性化冰品",
-            "handle": "recolte-9-15",
-            "published_at": "2017-09-04T18:44:17+08:00",
+            "id": 413209170,
+            "title": "新一代扣環掛勾 多功能的隨身助「手」",
+            "handle": "lulabop-10-13",
+            "published_at": "2017-09-22T11:18:22+08:00",
             "template_suffix": "flash",
-            "products_count": 4,
-            "cover_image_src": "https://cdn.shopify.com/s/files/1/0254/0393/collections/30_7b57872c-9f38-4b4a-8125-f5da60763658.jpg?v=1504835235",
-            "metafields": [
-                {
-                    "namespace": "citiesocial",
-                    "key": "brand-country",
-                    "value": "日本"
-                },
-                {
-                    "namespace": "citiesocial",
-                    "key": "brand-name",
-                    "value": "recolte"
-                },
-                {
-                    "namespace": "citiesocial",
-                    "key": "discount-off",
-                    "value": "62"
-                },
-                {
-                    "namespace": "citiesocial",
-                    "key": "ending-datetime-utc",
-                    "value": "2017-09-15 15:59"
-                },
-                {
-                    "namespace": "citiesocial",
-                    "key": "is-multiple-discount",
-                    "value": "true"
-                },
-                {
-                    "namespace": "citiesocial",
-                    "key": "normalized-title",
-                    "value": "日本 recolte 迷你冰淇淋機 一個按鈕即能輕鬆做出美味可口的個性化冰品 38 折起 | 9/15 結束"
-                }
+            "cover_image_src": "https://cdn.shopify.com/s/files/1/0254/0393/collections/COLLECTION_4358e1d0-4ecd-4d65-933f-55bf5e9f87d7.jpg?v=1507254343",
+            "primary_group_id": 18,
+            "video_url": "https://youtu.be/IRLSm0CKV4g",
+            "slide_images": [
+                "https://cdn.shopify.com/s/files/1/0872/8600/products/GarageTireSkates4_b9c784e7-e295-4831-9703-cef0f25c955b.png?v=1506050308",
+                "https://cdn.shopify.com/s/files/1/0872/8600/products/HotelSuitcase4_ce93ff7d-ea5e-4c78-9b14-e20d977cade6.png?v=1506050312",
+                "https://cdn.shopify.com/s/files/1/0872/8600/products/GirlsBar_6765099b-b743-448a-94ac-86694ec81157.png?v=1506050320",
+                "https://cdn.shopify.com/s/files/1/0872/8600/products/GirlsBarBathroom2_52ed9dc3-8c40-4127-9211-e5220a778e0e.png?v=1506050323",
+                "https://cdn.shopify.com/s/files/1/0872/8600/products/VespaHelmet2_1_a3b6a870-e43e-48a1-a9cd-006c72418e76.png?v=1506050327",
+                "https://cdn.shopify.com/s/files/1/0872/8600/products/ShoppingCart4_694a67ab-e17e-486c-80b0-99abff5f8f79.png?v=1506050331",
+                "https://cdn.shopify.com/s/files/1/0872/8600/products/TrainSuitcase3_715ef5bc-3572-4cd3-9084-094d6a83f294.jpg?v=1506050335"
             ],
-            "primary_group_id": 15,
-            "video_url": "https://www.youtube.com/embed/KaUXdvYTI3k?ecver=2"
+            "description_html": "<div>\n <br/>\n 於2012年創立的美國品牌Lulabop，是由一位兩個小孩的母親Mina Yoo所一手建立。每當抱著小朋友外出時，她總是碰到「不夠手」的狀況，她並想，如果此時「多一雙手」就好了。因此創造出Lulabop的首款主打商品：The qlipter。新一代的設計，更是功能性大增，成為輕巧便利的時尚配件！\n</div>"
         }
     ]
 }
