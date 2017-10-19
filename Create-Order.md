@@ -34,7 +34,7 @@
         "city": "台北市"(string),
         "address1": "中正區"(string),
         "address2": "八德路一段"(string),
-        "phone": "0912345678"(string, only numbers, +, -, (, ), # are allowed.)
+        "phone": "0912345678"(string, 必須為10碼手機號碼)
     },
     "transaction_amount": 30(integer)
 }
