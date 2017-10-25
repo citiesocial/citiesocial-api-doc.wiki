@@ -33,7 +33,7 @@
     `{"errors": "Invalid json format."}`  
 
     _Unable to claim refund, quantity is more than the amount can be refund.._  
-    `{"errors": "Unable to claim refund. variant_id:1793693507"}`  
+    `{"errors": "Unable to claim refund. refundable_quantity:1"}`  
     
     _No refundable line items, the order might already been cancelled, or not yet captured. Please check order-id is right._  
     `{"errors": "No refundable line items."}`   
