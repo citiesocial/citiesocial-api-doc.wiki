@@ -16,14 +16,14 @@
 ```
 {
     "line_items": [
-    {
-        "variant_id": 123450001(integer),
-        "quantity": 2(integer)
-    }, 
-    {
-        "variant_id": 123450002(integer),
-        "quantity": 1(integer)
-    }
+        {
+            "variant_id": 123450001(integer),
+            "quantity": 2(integer)
+        }, 
+        {
+            "variant_id": 123450002(integer),
+            "quantity": 1(integer)
+        }
     ],
     "email": "service@citiesocial.com"(string, must be valid email format),
     "shipping_address": {
