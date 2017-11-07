@@ -24,7 +24,7 @@
         "variant_id": 123450002(integer),
         "quantity": 1(integer)
     }
-],
+    ],
     "email": "service@citiesocial.com"(string, must be valid email format),
     "shipping_address": {
         "first_name": "小明"(string), 
@@ -36,7 +36,8 @@
         "address2": "八德路一段"(string),
         "phone": "0912345678"(string, 必須為10碼手機號碼)
     },
-    "transaction_amount": 30(integer)
+    "transaction_amount": 30(integer),
+    "channel_order_reference": "abcd1234"(string:128)
 }
 ```
 
@@ -109,7 +110,8 @@
             "phone": "0912345678"
         },
         "is_cancelled": false,
-        "email": "service@citiesocial.com"
+        "email": "service@citiesocial.com",
+        "channel_order_reference": "abcd1234"
     }
 }
 ```
